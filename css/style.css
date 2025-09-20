@@ -1,0 +1,68 @@
+/* ============================
+   Custom Styles for Bootstrap Project
+   ============================ */
+
+/* Global font */
+body 
+{
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* Navbar brand */
+.navbar-brand 
+{
+    font-size: 1.4rem;
+}
+
+/* Hero section */
+.hero 
+{
+    color: #fff;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+
+/* Section headings */
+h2 
+{
+    margin-bottom: 20px;
+}
+
+/* Cards */
+.card i 
+{
+    margin-bottom: 15px;
+}
+
+/* Contact form */
+form .form-control 
+{
+    border-radius: 8px;
+    box-shadow: none;
+    transition: all 0.3s ease-in-out;
+}
+
+form .form-control:focus 
+{
+    border-color: #0d6efd;
+    box-shadow: 0 0 5px rgba(13, 110, 253, 0.4);
+}
+
+/* Buttons */
+.btn 
+{
+    border-radius: 30px;
+    padding: 10px 20px;
+}
+
+/* Footer */
+footer i 
+{
+    font-size: 1.3rem;
+    transition: color 0.3s;
+}
+
+footer i:hover 
+{
+    color: #0d6efd;
+}
